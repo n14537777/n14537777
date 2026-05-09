@@ -1,0 +1,16 @@
+{
+  "app_name": "Hello Project",
+  "version": "1.0.0",
+  "author": "n14537777",
+  "settings": {
+    "default_language": "zh",
+    "supported_languages": ["zh", "en", "ja"],
+    "max_retries": 3,
+    "timeout": 30
+  },
+  "features": {
+    "multi_language_support": true,
+    "utility_functions": true,
+    "unit_tests": true
+  }
+}
