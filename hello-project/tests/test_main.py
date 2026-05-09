@@ -6,8 +6,17 @@ from src.main import greet, add
 
 def test_greet():
     """测试问候函数"""
+    # 测试中文问候
     result = greet("张三")
     assert result == "你好, 张三! 欢迎使用Hello Project."
+
+    # 测试英文问候
+    result = greet("John", "en")
+    assert result == "Hello, John! Welcome to Hello Project."
+
+    # 测试日文问候
+    result = greet("太郎", "ja")
+    assert result == "こんにちは, 太郎! Hello Projectへようこそ."
 
 
 def test_add():

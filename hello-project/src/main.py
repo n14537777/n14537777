@@ -3,9 +3,14 @@ Hello Project - 主模块
 """
 
 
-def greet(name: str) -> str:
-    """生成问候语"""
-    return f"你好, {name}! 欢迎使用Hello Project."
+def greet(name: str, language: str = "zh") -> str:
+    """生成多语言问候语"""
+    greetings = {
+        "zh": f"你好, {name}! 欢迎使用Hello Project.",
+        "en": f"Hello, {name}! Welcome to Hello Project.",
+        "ja": f"こんにちは, {name}! Hello Projectへようこそ."
+    }
+    return greetings.get(language, greetings["zh"])
 
 
 def add(a: int, b: int) -> int:
